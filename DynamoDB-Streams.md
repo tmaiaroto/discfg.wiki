@@ -23,4 +23,6 @@ So in order to get long polling (via Kinesis anyway) for other storage engines i
 
 If discfg is to do that, then there is really less of a need for DynamoDB streams. Or none at all.
 
-In the future, it may simply be nice to stream to Kinesis and call it a day. Perhaps also an option to trigger another Lambda with the event message being the changed key value...Which could turn things into a push system instead of a polling system.
+In the future, it may simply be nice to stream to Kinesis and call it a day. Perhaps also an option to trigger another Lambda with the event message being the changed key value...Which could turn things into a push system instead of a polling system. There's also SNS of course.
+
+So is long polling the way to go? Maybe...But when you're in AWS' infrastructure, it might be less important.
